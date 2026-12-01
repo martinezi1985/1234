@@ -44,7 +44,7 @@ h1.article {
   font-size: 36px;
   color: #333;
   position:relative;
-  margin: 1px 1px 1px 1px;
+  margin: 40px;
   padding: 10px;
 }
 
@@ -52,16 +52,16 @@ article p {
   font-size: 18px;
   color: #666;
   line-height: 1.6;
-  margin-left: 20px;
+  margin-left: 40px;
 }
 
 h3 {
   font-size: 24px;
-  margin: 20px;
+  margin: 40px 0 20px 0;
   color: #333;
   display: grid;
   grid-template-columns: 1fr;
-  
+  align-items: center;  
 }
 
 .section {
@@ -71,13 +71,13 @@ h3 {
   border-radius: 10px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
   padding: 40px;
-  margin: 20px;
-  display: flex;
+  margin: 40px;
   justify-content: center;
   align-items: center;
   border: 3px solid #070606;
   overflow: hidden;
-
+  display: grid;
+  grid-template-columns: 1fr;
 }
 
 
