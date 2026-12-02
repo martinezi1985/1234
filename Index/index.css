@@ -4,6 +4,8 @@
   box-sizing: border-box;
 }
 
+  @import "card";
+  
   .navbar {
     background-color: #333;
     color: #fff;
@@ -35,23 +37,8 @@
     text-decoration: underline;
   }
 
-.article {
-  width: 75%;
-  height: 75vh;
-  display: -ms-grid;
-  grid-template-columns: 1fr;
-  background-color: #ffffff;
-  padding: auto;
-}
 
-article p {
-  font-size: 18px;
-  color: #666;
-  line-height: 1.6;
-  margin-left: 40px;
-}
-
-.section {
+/* .section {
   width: 80%;
   height: 80%;
   background-color: #fff;
@@ -65,17 +52,33 @@ article p {
   overflow: hidden;
   display: grid;
   grid-template-columns: 1fr;
+} */
+/* Card Styles */
+.article {
+  display: flex;
+  justify-content: center;
 }
 
-section a {
-  font-size: 20px;
-  color: #333;
+.card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+.card-img-top{
+  width: 100%;
+  height: auto;
+}
+
+div a {
   text-decoration: none;
-  margin-left: 30px;
 }
 
-section a:hover,
-section a:focus {
+div a:hover {
   text-decoration: underline;
 }
 
