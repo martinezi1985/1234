@@ -4,33 +4,6 @@
   box-sizing: border-box;
 }
 
-
-@import "accordion";
-@import "alert";
-@import "avatar";
-@import "badge";
-@import "breadcrumb";
-@import "chip";
-@import "card";
-@import "carousel";
-@import "dialog";
-@import "menu";
-@import "list-group";
-@import "nav";
-@import "nav-overflow";
-@import "navbar";
-@import "drawer";
-@import "pagination";
-@import "placeholder";
-@import "popover";
-@import "progress";
-@import "spinner";
-@import "stepper";
-@import "toasts";
-@import "tooltip";
-@import "transitions";
-
-
   .navbar {
     background-color: #333;
     color: #fff;
