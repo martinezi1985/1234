@@ -78,15 +78,6 @@ article p {
   margin-left: 40px;
 }
 
-h3 {
-  font-size: 24px;
-  margin: 40px 0 20px 0;
-  color: #333;
-  display: grid;
-  grid-template-columns: 1fr;
-  align-items: center;  
-}
-
 .section {
   width: 80%;
   height: 80%;
@@ -101,6 +92,18 @@ h3 {
   overflow: hidden;
   display: grid;
   grid-template-columns: 1fr;
+}
+
+section a {
+  font-size: 20px;
+  color: #333;
+  text-decoration: none;
+  margin-left: 30px;
+}
+
+section a:hover,
+section a:focus {
+  text-decoration: underline;
 }
 
 
