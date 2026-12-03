@@ -58,15 +58,14 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 100px;
+  gap: 20px;
   width: 100%;
 }
 
 .card {
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  width: 300px;
+  flex-direction: column;
+  width: 320px;
   border: 1px solid #ddd;
   border-radius: 5px;
   overflow: hidden;
