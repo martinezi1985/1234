@@ -56,17 +56,22 @@
 /* Card Styles */
 .article {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
+  gap: 100px;
+  width: 100%;
 }
 
 .card {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
   width: 300px;
   border: 1px solid #ddd;
   border-radius: 5px;
   overflow: hidden;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-  margin-left: 10px;
-  margin-top: 10px;
+  margin: 20px;
 }
 
 .card-img-top{
@@ -78,7 +83,8 @@ div a {
   text-decoration: none;
 }
 
-div a:hover {
+div a:hover,
+div a:focus {
   text-decoration: underline;
 }
 
